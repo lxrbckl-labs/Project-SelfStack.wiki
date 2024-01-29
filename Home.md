@@ -1,3 +1,16 @@
+### `Installation`
+```bash
+git clone https://github.com/lxRbckl/Project-Heimir.git
+
+cd Project-Heimir
+
+echo -e '#!/bin/bash\n\nnode ./hook/pre-commit.js' > .git/hooks/pre-commit
+chmod +x .git/hooks/pre-commit
+```
+*`What the following does; this installation for developer mode`*
+
+---
+
 ### `Using Kubernetes`
 ```yaml
 apiVersion: v1
