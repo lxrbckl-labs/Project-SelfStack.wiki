@@ -18,7 +18,6 @@ kind: Pod
 metadata:
   name: heimir
 spec:
-
   restartPolicy: Always
   containers:
     - name: heimir
