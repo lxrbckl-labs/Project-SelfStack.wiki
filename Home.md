@@ -25,7 +25,7 @@ spec:
       env:
         - name: tokendiscord
           value: ""
-        - name: tokenGitHub
+        - name: tokenOctokit
           value: ""
 ```
 *`What the following does`*
