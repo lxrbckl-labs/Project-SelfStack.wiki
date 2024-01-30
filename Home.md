@@ -23,7 +23,7 @@ spec:
     - name: heimir
       image: lxrbckl/project-heimir:latest
       env:
-        - name: tokendiscord
+        - name: tokenDiscord
           value: ""
         - name: tokenOctokit
           value: ""
