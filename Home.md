@@ -18,11 +18,24 @@ kind: Pod
 metadata:
   name: heimir
 spec:
+
   restartPolicy: Always
   containers:
     - name: heimir
       image: lxrbckl/project-heimir:latest
       env:
+        - name: owner
+          value: 'lxRbckl'
+        - name: filepath
+          value: 'data.json'
+        - name: branch
+          value: 'Project-Heimir-2'
+        - name: users
+          value: 'ala2q6,lxRbckl'
+        - name: repository
+          value: 'Project-Heimir'
+        - name: channelId
+          value: '1199281939547435030'
         - name: tokenDiscord
           value: ""
         - name: tokenOctokit
