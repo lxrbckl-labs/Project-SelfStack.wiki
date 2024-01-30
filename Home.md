@@ -37,9 +37,9 @@ spec:
         - name: channelId
           value: '1199281939547435030'
         - name: tokenDiscord
-          value: ""
+          value: ''
         - name: tokenOctokit
-          value: ""
+          value: ''
 ```
 *`What the following does`*
 
