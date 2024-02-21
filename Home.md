@@ -5,7 +5,6 @@ version: '3.8'
 services:
   heimir:
     image: lxrbckl/project-heimir:latest
-    restart: always
     environment:
       - owner=
       - users=
