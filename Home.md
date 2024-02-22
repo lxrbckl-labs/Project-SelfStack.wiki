@@ -9,11 +9,13 @@ services:
       - owner=
       - users=
       - branch=
+      - guildId=
       - filepath=
       - channelId=
       - repository=
       - tokenOctokit=
       - tokenDiscord=
+      - applicationId=
 ```
 *`What the following does`*
 
