@@ -12,8 +12,8 @@ services:
       - filepath=
       - channelId=
       - repository=
-      - tokenDiscord=
       - tokenOctokit=
+      - tokenDiscord=
 ```
 *`What the following does`*
 
