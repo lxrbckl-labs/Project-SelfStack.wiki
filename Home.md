@@ -6,18 +6,29 @@ services:
   heimir:
     image: lxrbckl/project-heimir:latest
     environment:
+      - tokenDiscord=
+      - tokenOctokit=
+
       - owner=
+      - filepath=data.json
       - users=
       - branch=
-      - guildId=
-      - filepath=
-      - channelId=
       - repository=
-      - tokenOctokit=
-      - tokenDiscord=
+
+      - guildId=
+      - channelId=
       - applicationId=
+
+x-global:
+  pull: always
 ```
 *`What the following does`*
+
+### `Bootstrap Data`
+```json
+{}
+```
+*` `*
 
 ---
 
