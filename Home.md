@@ -10,6 +10,7 @@ services:
       - tokenOctokit=
 
       - owner=
+      - configLink=
       - filepath=data.json
       - users=
       - branch=
