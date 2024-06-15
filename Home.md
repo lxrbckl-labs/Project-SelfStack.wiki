@@ -25,12 +25,4 @@ x-global:
 ```
 *`What the following does`*
 
-### `Bootstrap Data`
-```json
-{}
-```
-*` `*
-
----
-
 ### [`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-heimir/general)
