@@ -6,19 +6,10 @@ services:
   heimir:
     image: lxrbckl/project-heimir:latest
     environment:
-      - tokenDiscord=
-      - tokenOctokit=
-
       - owner=
-      - configLink=
-      - filepath=data.json
-      - users=
-      - branch=
-      - repository=
-
-      - guildId=
-      - channelId=
-      - applicationId=
+      - tokenOctokit=
+      - linkGithubUsers=
+      - linkOctokitConfig=
 
 x-global:
   pull: always
