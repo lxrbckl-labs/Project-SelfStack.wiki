@@ -17,6 +17,10 @@ services:
 x-global:
   pull: always
 ```
-*`What the following does`*
 
-### [`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-heimir/general)
+---
+
+## Resources
+[`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-heimir/general)
+
+---
