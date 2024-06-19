@@ -1,5 +1,8 @@
-### `Docker Compose`
-```yaml
+## Docker Compose
+
+*`docker-compose.yml`*
+> `variable` **`required?`** `variable purpose`
+```yml
 version: '3.8'
 
 services:
