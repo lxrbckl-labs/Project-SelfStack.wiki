@@ -1,5 +1,5 @@
 # Project Heimir
-> Maintain currency of your portfolio database with consistent updates.
+> Autonomous repository archive manager designed provide data to a portfolio algorithm.
 
 ---
 
