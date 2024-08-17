@@ -13,9 +13,6 @@ services:
       - tokenOctokit=
       - linkGithubUsers=
       - linkOctokitConfig=
-
-x-global:
-  pull: always
 ```
 
 ---
