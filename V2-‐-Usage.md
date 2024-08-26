@@ -9,10 +9,13 @@ services:
   heimir:
     image: lxrbckl/project-heimir:latest
     environment:
-      - owner=
       - tokenOctokit=
-      - linkGithubUsers=
-      - linkOctokitConfig=
+
+      - branch=
+      - owner=
+      - repository=
+      - file=
+      - urlGitHubUsers=
 ```
 
 ---
