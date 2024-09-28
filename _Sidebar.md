@@ -1,5 +1,3 @@
-[lxrbckl.com](https://lxrbckl.com)
-
 <div align="center">
   <p> </p> <!-- Text above the image -->
   <a href="https://www.lxrbckl.com/">
